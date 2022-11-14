@@ -8,3 +8,5 @@ Welcome to the horcrux-wallets wiki!
 * [La boîte à outils](https://github.com/ethers-io/ethers.js) ([la version interactive](https://playground.ethers.org/))
   * ne pas utiliser Axios mais ethers.utils.fetchJson
   * [utiliser pbkdf2 à la place SHA256 pour la dérivation de clé](https://github.com/ethers-io/ethers.js/blob/ce8f1e4015c0f27bf178238770b1325136e3351a/packages/pbkdf2/README.md) 
+  * `const { pbkdf2 } = require("@ethersproject/pbkdf2");`
+
